@@ -1,0 +1,18 @@
+{
+ "animation": {
+  "frametime": 6,
+  "interpolate": false,
+  "width": 128,
+  "height": 36,
+  "frames": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   0,
+   1,
+   2
+  ]
+ }
+}

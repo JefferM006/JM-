@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "jm_meadow",
+  "version": "${version}",
+  "name": "JM Meadow",
+  "description": "Pixel-art meadow for grass blocks: wind-swept grass, mushrooms, ferns, fallen leaves, moss, ants and flying butterflies. Visual only: no mobs, no entities.",
+  "authors": ["JM"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "main": ["dev.jmmeadow.JmMeadow"],
+    "client": ["dev.jmmeadow.JmMeadowClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
