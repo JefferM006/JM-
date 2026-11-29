@@ -5,6 +5,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Unir las dos carpetas
+        run: cp -r JM_Meadow_subida_2_de_2/src/. JM_Meadow_subida_1_de_2/src/
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -12,8 +14,10 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: 9.2.1
-      - run: gradle build --no-daemon
+      - name: Compilar
+        working-directory: JM_Meadow_subida_1_de_2
+        run: gradle build --no-daemon
       - uses: actions/upload-artifact@v4
         with:
           name: jm-meadow-jar
-          path: build/libs/jm-meadow-*[0-9].jar
+          path: JM_Meadow_subida_1_de_2/build/libs/jm-meadow-*[0-9].jar
